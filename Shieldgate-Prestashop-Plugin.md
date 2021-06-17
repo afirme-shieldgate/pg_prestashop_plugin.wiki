@@ -26,7 +26,7 @@ Puede descargar la versión estable actual desde: https://github.com/afirme-shie
 7. Hacemos clic en **seleccionar archivo** o podemos **Arrastrar** la carpeta del Shieldgate Prestashop Plugin en formato .zip o .rar.
 8. Esperaremos hasta que la pantalla **Instalando módulo** cambie a **Módulo instalado!**. 
 9. Ahora podemos hacer clic en el botón **Configurar** que se muestra en la pantalla o en el botón **Configurar** que se muestra en la sección **Pago** en el **Administrador de módulos**.
-10. Dentro de las **Configuraciones de la pasarela de pago** necesitamos configurar o las credenciales de CLIENT/SERVER proporcionadas por **Shieldgate**, podemos seleccionar el **Idioma de pago** que se mostrará al usuario, también debemos seleccionar un **Entorno**, de forma predeterminada, STG (Staging) está configurado.
+10. Dentro de las **Configuraciones de la pasarela de pago** necesitamos configurar o las credenciales de CLIENT/SERVER proporcionadas por **Shieldgate**, podemos seleccionar el **Idioma de pago** que se mostrará al usuario, también debemos seleccionar un **Entorno**, de forma predeterminada, Pruebas (Staging) está configurado.
 11. ¡Felicitaciones! Ahora tenemos el Shieldgate Prestashop Plugin configurado correctamente.
 
 ## 4.- Considerations and Comments
