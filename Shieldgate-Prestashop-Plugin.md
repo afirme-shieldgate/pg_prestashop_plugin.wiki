@@ -31,8 +31,19 @@ Puede descargar la versión estable actual desde: https://github.com/afirme-shie
 
 ## 4.- Considerations and Comments
 ### 4.1.- Reembolsos
-- La versión del plugin **1.0.0** no soporta **Reembolsos parciales** de Prestashop. Sin embargo, el complemento admite **Reembolsos estándar** de Prestashop.
+- La versión del plugin **2.0.0** no soporta **Reembolsos parciales** de Prestashop. Sin embargo, el complemento admite **Reembolsos estándar** de Prestashop.
 - El **Reembolso estándar** se puede interpretar como un reembolso parcial por parte de Shieldgate, el éxito de la operación depende de que la red de pago configurada acepte reembolsos parciales.
-### 4.2.- Webhook
-- El Shieldgate Prestashop Plugin tiene un webhook interno para mantener actualizados los estados de las transacciones entre Prestashop y Shieldgate.
-- El webhook está ubicado en **http://{my_store}/prestashop/es/module/pg_prestashop_plugin/webhook**, esta URL se configurará en las credenciales CLIENT/SERVER.
+### 4.2. Webhook
+El Shieldgate Prestashop Plugin tiene un webhook interno para mantener actualizados los estados de las transacciones entre Prestashop y Shieldgate. Debe seguir los siguientes pasos para configurar el webhook:
+1. Inicie sesión en el Back-office de Prestashop.
+2. Vaya a Parámetros avanzados -> Opciones del menú Servicios web para abrir la página Servicios web.
+3. Redirigirá a la página de Servicios Web que tiene la lista de servicios Web disponibles y el formulario de configuración para configurar el servicio.
+4. Necesitamos habilitar el campo llamado **Habilitar el servicio web Prestashop**.
+5. Haga clic en el botón **Guardar**.
+6. Haga clic en el botón **Agregar nueva clave de servicio web** para agregar una nueva clave de servicio web para acceder solo a ciertos recursos de la tienda Prestashop.
+7. Necesitamos configurar la **Clave**, esta es una clave única. Puede ingresarlo manualmente o hacer clic en el botón Generar para generar una clave aleatoria para el servicio web.
+8. También configuramos la **Descripción de la clave**, puede proporcionar la descripción con respecto a la clave para una mejor comprensión.
+9. Estableceremos **Estado** en Habilitar para proporcionar una concesión para acceder a los datos utilizando la clave.
+10. Finalmente, necesitamos configurar el campo **Permiso** para proporcionar el permiso para acceder a los datos usando la clave determinada. Aquí tenemos que buscar el recurso llamado **shieldgatewebhook** y seleccionar la casilla de verificación **Agregar (POST)**.
+11. El webhook está ubicado en **https://{mystoreurl}/api/shieldgatewebhook?ws_key=KEY_GENERATED_ON_STEP_6**.
+12. Debe proporcionar esta URL a su agente de Shieldgate.
